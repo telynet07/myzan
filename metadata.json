@@ -1,0 +1,6 @@
+{
+  "name": "Mizan Finance",
+  "description": "Comprends tes dépenses, maîtrise ton budget. Application complète de gestion des finances personnelles avec comptes, budgets, graphiques et suivi d'épargne.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
